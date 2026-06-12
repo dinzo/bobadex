@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bobadex</title>
+  <meta name="description" content="Gotta sip 'em all — remember your perfect boba order at every shop.">
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#FFF6EB" id="metaTheme">
+
+  <!-- iOS home-screen app -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Bobadex">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main id="app" aria-live="off"></main>
+
+  <nav id="tabbar" aria-label="Main navigation">
+    <a href="#/shops" class="tab" data-tab="shops">
+      <span class="tab-emoji" aria-hidden="true">🧋</span>
+      <span class="tab-label">Shops</span>
+    </a>
+    <a href="#/map" class="tab" data-tab="map">
+      <span class="tab-emoji" aria-hidden="true">🗺️</span>
+      <span class="tab-label">Map</span>
+    </a>
+    <a href="#/new" class="fab" aria-label="Log a new sip">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false">
+        <path d="M12 4.5v15M4.5 12h15" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+      </svg>
+    </a>
+    <a href="#/diary" class="tab" data-tab="diary">
+      <span class="tab-emoji" aria-hidden="true">📖</span>
+      <span class="tab-label">Diary</span>
+    </a>
+    <a href="#/settings" class="tab" data-tab="settings">
+      <span class="tab-emoji" aria-hidden="true">⚙️</span>
+      <span class="tab-label">Settings</span>
+    </a>
+  </nav>
+
+  <div id="toasts" role="status" aria-live="polite"></div>
+  <dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

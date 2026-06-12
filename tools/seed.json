@@ -1,0 +1,18 @@
+{
+  "version": 1, "name": "Mia", "customToppings": [], "hintDismissed": true,
+  "shops": [
+    { "id": "s1", "name": "Boba Guys", "area": "Mission, SF", "note": "their 30% sweet = a normal 50%", "lat": 37.7614, "lng": -122.4216, "createdAt": "2026-03-01T10:00:00Z" },
+    { "id": "s2", "name": "Sunright Tea Studio", "area": "Daly City", "note": "", "lat": 37.7044, "lng": -122.4646, "createdAt": "2026-04-01T10:00:00Z" },
+    { "id": "s3", "name": "Tpumps", "area": "San Mateo", "note": "cash only!! bring $", "lat": 37.5664, "lng": -122.3232, "createdAt": "2026-05-01T10:00:00Z" },
+    { "id": "s4", "name": "Urban Ritual", "area": "SoMa, SF", "note": "", "createdAt": "2026-05-20T10:00:00Z" }
+  ],
+  "checkins": [
+    { "id": "c1", "shopId": "s1", "drink": "Strawberry Matcha Latte", "size": "Large", "sweetness": 30, "ice": "Less ice", "toppings": ["Boba"], "rating": "loved", "notes": "THE one. always get this", "date": "2026-06-10", "createdAt": "2026-06-10T15:00:00Z" },
+    { "id": "c2", "shopId": "s1", "drink": "Hong Kong Milk Tea", "size": null, "sweetness": 50, "ice": "Regular ice", "toppings": ["Grass jelly"], "rating": "okay", "notes": "", "date": "2026-05-22", "createdAt": "2026-05-22T15:00:00Z" },
+    { "id": "c3", "shopId": "s2", "drink": "Taro Milk Tea", "size": "Medium", "sweetness": 75, "ice": "Less ice", "toppings": ["Taro balls", "Pudding"], "rating": "loved", "notes": "so creamy", "date": "2026-06-07", "createdAt": "2026-06-07T15:00:00Z" },
+    { "id": "c4", "shopId": "s2", "drink": "Wintermelon Oolong", "size": null, "sweetness": 25, "ice": "No ice", "toppings": [], "rating": "nope", "notes": "tasted like sad water", "date": "2026-05-30", "createdAt": "2026-05-30T15:00:00Z" },
+    { "id": "c5", "shopId": "s3", "drink": "Mango Green Tea", "size": "Large", "sweetness": 100, "ice": "Extra ice", "toppings": ["Crystal boba"], "rating": "loved", "notes": "", "date": "2026-05-17", "createdAt": "2026-05-17T15:00:00Z" },
+    { "id": "c6", "shopId": "s4", "drink": "Brown Sugar Boba Milk", "size": null, "sweetness": 50, "ice": "Less ice", "toppings": ["Boba", "Cheese foam"], "rating": "okay", "notes": "pretty but heavy", "date": "2026-04-22", "createdAt": "2026-04-22T15:00:00Z" },
+    { "id": "c7", "shopId": "s1", "drink": "Jasmine Milk Tea", "size": null, "sweetness": 50, "ice": "Regular ice", "toppings": ["Boba"], "rating": "okay", "notes": "", "date": "2026-03-15", "createdAt": "2026-03-15T15:00:00Z" }
+  ]
+}
